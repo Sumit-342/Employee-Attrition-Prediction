@@ -105,7 +105,7 @@ Among the evaluated models, **Logistic Regression** was selected as the most sui
 ---
 
 ## Project Structure
-
+```
 EmployeeAttritionPrediction_Sumit/
 │
 ├── analysis.ipynb
@@ -120,7 +120,7 @@ EmployeeAttritionPrediction_Sumit/
 │   └── roc_curve.png
 │
 └── README.md
-
+```
 
 ---
 
